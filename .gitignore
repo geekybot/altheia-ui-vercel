@@ -1,0 +1,95 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.env
+
+# macOS system files
+.DS_Store
+
+# Node dependencies
+node_modules/
+
+# Build output
+/build
+/dist
+
+# Production environment files
+.env.production.local
+.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+
+# Optional npm cache directory
+.npm/
+
+# React-specific
+*.env
+.env.*
+!.env.example
+coverage/
+
+# Testing
+jest-test-results.json
+test-output/
+
+# Misc
+*.log
+
+FRONTEND_IMPLEMENTATION_GAP_ANALYSIS.md
+PHASE_1_IMPLEMENTATION_PLAN.md
+package-lock.json
+WEB3_DEVELOPMENT_GUIDE.md
+WEB3_INTEGRATION_COMPLETE.md
+AltheiaSRS.md
+
+# Vite build output
+/dist
+
+# Vite cache
+.vite/
+
+# VitePress build output (if using VitePress)
+.vitepress/dist
+
+# Vitest cache (if using Vitest for testing)
+.vitest/
+
+docs/
+
+.bolt/
+
+*.md
